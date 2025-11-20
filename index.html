@@ -1,0 +1,1252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arise</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Stencil:opsz,wght@10..72,100..900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+    <style>
+        body{
+            margin: 0px; padding: 0px;
+            font-family: 'Sarabun', sans-serif; 
+            background-color:#0F172A;
+        }
+        nav{
+            background-color:#19284b;
+            position: fixed;
+            width:100%;
+            top:0;
+            left:0;
+            z-index: 1000;
+            height: 80px;
+            display: flex;
+            align-items: center;
+        }
+        .content{
+            margin-top: 80px; /* nav height */
+            width: 100%;
+            padding-bottom: 50px;
+        }
+        .logo{
+            height: 60px;
+            margin: 10px;
+            width:60px;
+            position:relative;
+            left:140px;
+        }
+        a{
+            text-decoration: none;
+            color:#94a3b8;
+            position:relative;
+            top:20px;
+            margin:20px;
+            font-family: arial;
+            transition-duration: 1s;
+        }
+        .nav-links {
+            display: flex;
+            margin-left: auto;
+            margin-right: 20px;
+        }
+        a:hover{
+            color:whitesmoke;
+        }
+        .t{
+            background-color:#8A2BE2;
+            font-family: 'Sarabun', sans-serif;
+            color:#ffffff;
+            width:120px;
+            height:50px;
+            transition-duration: 1s;
+            border: none;
+            cursor: pointer;
+            position:relative;
+            top:-13px;
+        }
+        .t:hover{
+            background:#22FF99;
+        }
+        .ko{
+            width:100%;
+            height:600px;
+            object-fit: cover;
+        }
+        .hero-section {
+            position: relative;
+            width: 100%;
+            height: 600px;
+        }
+        .hi{
+            font-size: 50px;
+            color: #ffffff;
+            text-align: center;
+            position: absolute;
+            top: 150px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100%;
+        }
+        .em{
+            font-size: 35px;
+            color:#ffffff;
+            display: block;
+            margin-top: 10px;
+            position: absolute;
+            left:28%;
+        }
+        .hu {
+            position: absolute;
+            top: 290px;
+            left: 50%;
+            transform: translateX(-50%);
+            color:#94a3b8;
+            font-size:25px;
+            text-align: center;
+            width: 80%;
+            max-width: 800px;
+        }
+        .bhai{
+            position:absolute;
+            background-color:#6366f1;
+            color:#ffffff;
+            top: 410px;
+            left: 44%;
+            width:200px;
+            height:60px;
+            margin:0;
+            text-decoration: none;
+            transition-duration: 1s;
+            font-size: 18px;
+        }
+        .bhai:hover{
+            background-color: rgb(116, 69, 162);
+            color:#e2e8f0;
+        }
+        .features-section {
+            padding: 80px 20px;
+            text-align: center;
+        }
+        #love{
+            color:#ffffff;
+            font-size: 40px;
+            margin-bottom: 20px;
+            position: relative;
+            bottom: 80px;
+            left:20px;
+        }
+        .hasu{
+            color:#94a3b8;
+            font-size: 20px;
+            max-width: 600px;
+            margin: 0 auto 50px;
+            position:relative;
+            bottom: 60px;
+            left:20px;
+        }
+        .features-container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            margin-bottom: 50px;
+        }
+        .b, .ka{
+            background-color: #1e293b;
+            border: 1px solid #334155;
+            padding: 25px;
+            width: 499px;
+            height: auto;
+            text-align: left;
+        }
+        .emoji, .icon{
+            font-size: 36px;
+            margin-bottom: 15px;
+        }
+        .p, .pi{
+            color:#ffffff;
+            font-size: 24px;
+            margin-bottom: 15px;
+        }
+        .k, .miku{
+            color:#94a3b8;
+            font-size: 14px;
+            margin-bottom: 15px;
+            line-height: 1.5;
+        }
+        .words, .mcm{
+            color: #10b981;
+            margin-bottom: 6px;
+            font-size: 15px;
+        }
+        .wa{
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin: 50px 0;
+        }
+        .hmm, .hukum, .kunku, .hasini{
+            border:1px solid #334155;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        #nana{
+            text-align: center;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 40px;
+            width:95%;
+            height:auto;
+        }
+        .niru{
+            color:#ffffff;
+            font-size: 40px;
+            margin-bottom: 20px;
+        }
+        .oil{
+            color:#e2e8f0;
+            font-size: 20px;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .lokha{
+            height:200px;
+            position:relative;
+            top:20px;
+        }
+        .team{
+            color:#ffffff;
+            font-size: 20px;
+            position:relative;
+            top:20px;
+            left:-570px;
+        }
+        .kichiri{
+            width:90%;
+            position: relative;
+            top:20px;
+            left:-30px;
+        }
+       .num{
+        color:#ffffff;
+        position: absolute;
+        bottom:130px;
+        left:1280px;
+       }
+       .solid{
+        color:#ffffff;
+        font-size: 20px;
+        border: 1px solid blue;
+        width:200px;
+        height:auto;
+        position: absolute;
+        top:110px;
+       }
+       .joke{
+        color:#B66CFF;
+        font-size:30px;
+        position: absolute;
+        bottom:240px;
+        left:95px;
+       }
+       .roller{
+        border: 3px solid #00E5FF;
+        width:290px;
+        height:310px;
+        position: absolute;
+        top:130px;
+        color:#ffffff;
+        background-color: #1A0033;
+       }
+       .iconic{
+        font-size:30px;
+        position:relative;
+        left:-5px;
+        top:2px;
+       }
+       .apple{
+        color:#334155;
+        font-size:15px;
+       }
+       .green, .yellow, .voilet, .product{
+        font-family:Courier;
+        position:relative;
+        top:-20px;
+        color:#E0D5FF;
+       }
+       .yellow{
+        position:relative;
+        left:-20px;
+       }
+       .collecter{
+        position:relative;
+        left:-45px;
+        top:-20px;
+       }
+       .magic, .powder{
+        position:relative;
+        left:-45px;
+       }
+       .reddit{
+        position:relative;
+        left:-10px;
+        top:-19px;
+       }
+       .voilet, .product{
+        position:relative;
+        left:-30px;
+       }
+       .gas{
+        background-color:#10b981;
+        color:#ffffff;
+        width:120px;
+        height:40px;
+        border:none;
+        cursor: pointer;
+        position: absolute;
+        bottom:10px;
+        left:-75px;
+       }
+       .magic{
+        position:relative;
+        top:-20px;
+       }
+       .powder{
+        position:relative;
+        top:-20px;
+       }
+       .singer{
+        border:3px solid #00E5FF;
+        width:290px;
+        height:310px;
+        position:relative;
+        left:550px;
+        top:67px;
+        background-color:#1A0033 ;
+       }
+       .lala{
+        color:#B66CFF;
+        font-size:30px;
+        position: absolute;
+        bottom:-2px;
+        left:599px;
+       }
+       .young{
+        font-size:30px;
+        color:#ffffff;
+        position:relative;
+        bottom:220px;
+        right:20px;
+       }
+       .power{
+        color:#334155;
+        font-size:15px;
+        position:relative;
+        bottom:220px;
+        right:15px;
+       }
+       .tel{
+        position:relative;
+        bottom:220px;
+        right:80px;
+       }
+       .hin{
+        position:relative;
+        bottom:220px;
+        right:70px;
+        color:#ffffff;
+        font-family:Courier;
+       }
+       .mat{
+        position:relative;
+        bottom:220px;
+        right:120px;
+       }
+       .idea{
+        position:relative;
+        bottom:220px;
+        right:110px;
+        color:#ffffff;
+        font-family:Courier;
+       }
+       .phy{
+        position:relative;
+        bottom:220px;
+        right:75px;
+       }
+       .che{
+        position:relative;
+        bottom:220px;
+        right:60px;
+        color:#ffffff;
+        font-family:Courier;
+       }
+       .pj{
+        position:relative;
+        bottom:220px;
+        right:105px;
+       }
+       .jp{
+        position:relative;
+        bottom:220px;
+        right:85px;
+        color:#ffffff;
+        font-family:Courier;
+       }
+       .jet{
+        background-color:#10b981;
+        color:#ffffff;
+        width:120px;
+        height:40px;
+        border:none;
+        cursor: pointer;
+        position: relative;
+        bottom:230px;
+        left:-20px;
+       }
+       .meta{
+        width:290px;
+        height:310px;
+        border:3px solid #00E5FF;
+        position: relative;
+        left:1100px;
+        top:-50px;
+        background-color: #1A0033;
+       }
+       .kiter{
+        color:#B66CFF;
+        font-size:30px;
+        position: relative;
+        bottom:20px;
+       }
+        .bitter{
+            font-size:35px;
+            color:#ffffff;
+            position: relative;
+            bottom:40px;
+        }
+        .blue{
+            color:#334155;
+        font-size:15px;
+        position:relative;
+        bottom:40px;
+        right:2px;
+        }
+        .maa{
+            position:relative;
+            bottom:30px;
+            left:-10px;
+        }
+        .paa{
+            position:relative;
+            bottom:30px;
+            left:-5px;
+            font-family: Courier;
+            color: #ffffff;
+        }
+        .va{
+            position:relative;
+            bottom:30px;
+            left:-40px;
+        }
+        .vi{
+            position:relative;
+            bottom:30px;
+            left:-25px;
+            font-family: Courier;
+            color: #ffffff;
+        }
+        .ur{
+            position:relative;
+            bottom:30px;
+            left:-30px;
+        }
+        .ke{
+            position:relative;
+            bottom:30px;
+            left:-20px;
+            font-family: Courier;
+            color: #ffffff;
+        }
+        .ye{
+            position:relative;
+            bottom:30px;
+            left:-35px;
+        }
+        .dha{
+            position:relative;
+            bottom:30px;
+            left:-20px;
+            font-family: Courier;
+            color: #ffffff;
+        }
+        .brand{
+            background-color:#10b981;
+            color:#ffffff;
+            width:120px;
+            height:40px;
+            border:none;
+            cursor: pointer;
+            position: relative;
+            bottom:50px;
+            left:-15px;
+        }
+        .hin, .idea, .che, .jp{
+           color:#E0D5FF;
+           position:relative;
+           left:-20px;
+        }
+        .paa, .vi, .ke, .dha{
+            color:#E0D5FF;
+        }
+        .tel, .mat, .phy, .pj{
+            position: relative;
+            left:-20px;
+        }
+        #why{
+            background-color:#8D7B68;
+            position:relative;
+            bottom:10px;
+            width: 100%;
+            height:500px;
+        }
+        .kilo{
+            color:#ffffff;
+            font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        }
+        .count{
+            color:#0F172A;
+            font-size: 20px;
+            position: relative;
+            bottom:20px;
+            left:20px;
+        }
+        .deva{
+            border:2px solid #8B5CF6;
+            width:320px;
+            height:200px;
+            position:relative;
+            bottom:20px;
+            left:20px;
+            background-color: #1C2D52;
+        }
+        .clock{
+            color:#10b981;
+            font-size:50px;
+            position: relative;
+            top:-10px;
+            left:-1px;
+        }
+        .rowdy{
+            color:#4b71a6;
+            font-size:20px;
+            position: relative;
+            bottom:50px;
+            right:10px;
+        }
+        .sha{
+            border:2px solid #8B5CF6;
+            width:320px;
+            height:200px;
+            position:relative;
+            bottom:224px;
+            left:390px;
+            background-color: #1C2D52;
+        }
+        .tam{
+            color:#10b981;
+            font-size:50px;
+            position: relative;
+            top:-10px;
+            left:-1px;
+        }
+        .music{
+            color:#4b71a6;
+            font-size:20px;
+            position: relative;
+            bottom:60px;
+            right:1px;
+        }
+        .toy{
+            border:2px solid #8B5CF6;
+            width:320px;
+            height:200px;
+            position:relative;
+            bottom:428px;
+            left:760px;
+            background-color: #1C2D52;
+        }
+        .king{
+            color:#10b981;
+            font-size:50px;
+            position: relative;
+            top:-10px;
+            left:-1px;
+        }
+        .sak{
+            color:#4b71a6;
+            font-size:20px;
+            position: relative;
+            bottom:60px;
+            right:1px;
+        }
+        .koda{
+            border:2px solid #8B5CF6;
+            width:320px;
+            height:200px;
+            position:relative;
+            bottom:632px;
+            left:1130px;
+            background-color: #1C2D52;
+        }
+        .usiri{
+            color:#10b981;
+            font-size:50px;
+            position: relative;
+            top:-10px;
+            left:-1px;
+        }
+        .refer{
+            color:#4b71a6;
+            font-size:20px;
+            position: relative;
+            bottom:60px;
+            right:1px;
+        }
+        .company{
+            color:#C7CFE9;
+            font-size:20px;
+            position: relative;
+            top:-620px;
+        }
+         #contact{
+       background-color:#0F172A;
+            position:relative;
+            bottom:150px;
+            width: 100%;
+            height:550px;
+       }
+         .contact1{
+          color:#ffffff;
+          font-size:40px;
+          position: relative;
+          top:20px;
+          margin-left: 640px;
+         }
+         .para-graph{
+          color:#94a3b8;
+          font-size:20px;
+          position: relative;
+          bottom:10px;
+          width: 80%;
+          margin-left:300px;
+         }
+         .form{
+    width: 620px;
+    min-height: 700px;
+    background: #1A2A3D;  
+    margin: 0 auto; 
+    margin-left: 80px; 
+}
+.send-us{
+    color:#ffffff;
+    position:relative;
+    font-size: 30px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    top:50px;
+    left:50px;
+}
+.tc{
+ color:#5377b2;
+ position:relative;
+ top:30px;
+ left:30px;
+}
+.banner{
+    width:190px;
+    height:30px;
+    position:relative;
+    top:45px;
+    left:40px;
+    background-color: #1A0033;
+    color:white;
+     border:1px solid #00E5FF;
+}
+.label{
+    color:#ffffff;
+    font-size: 20px;
+    font-family:'Lucida Sans';
+    position:relative;
+    top:40px;
+    left:40px;
+}
+.banner2{
+    width:190px;
+    height:30px;
+    position:relative;
+    left:360px;
+    top:10px;
+    background-color:#1A0033;
+    color:white;
+     border:1px solid #00E5FF;
+}
+.label2{
+    color:white;
+    position:relative;
+    left:160px;
+    top:10px;
+    font-size:20px;
+    font-family:'Lucida Sans';
+}
+.banner3{
+    background-color:#1A0033;
+    color:white;
+    position:relative;
+    width:85%;
+    height:30px;
+    top:70px;
+    left:40px;
+    border:1px solid #00E5FF;
+}
+.label3{
+    color:white;
+    position:relative;
+    left:-160px;
+    top:70px;
+    font-size:20px;
+    font-family:'Lucida Sans';
+}
+.label4{
+    position:absolute;
+    color:white;
+    font-family:'Lucida Sans';
+    font-size:20px;
+    top:470px;
+    left: 120px;
+}
+.banner4{
+    position:relative;
+    width:85%;
+    background-color:#1A0033;
+    border:2px solid #00E5FF;
+    height:40px;
+    top:130px;
+    color:white;
+    left:40px;
+}
+#banner5{
+    position:relative;
+    top:190px;
+    width:85%;
+    background-color:#0f172a80;
+    color:white;
+    border:2px solid #6366f133;
+    left:40px;
+}
+.label5{
+    position:relative;
+    top:190px;
+    right:490px;
+    color:white;
+    font-family:'Lucida Sans';
+    font-size:20px;
+}
+.submit{
+    background-color: blueviolet;
+    color: #ffffff;
+    color: #ffffff;
+    width: 30%;
+    height: 50px;
+    border:1px solid black;
+    cursor: pointer;
+    position: absolute;
+    top: 760px;
+    left: 150px;
+    font-size: 16px;
+}
+.side{
+    border:2px solid #6366f133;
+     background-color:#1A2A3D;
+            position:relative;
+            bottom:150px;
+            width: 40%;
+            height:390px;
+            left:760px;
+            top:-565px;
+}
+.quick{
+    color:white;
+    font-family:'Times New Roman';
+    font-size:29px;
+    position:relative;
+    left:50px;
+}
+.div1{
+    border:2px solid #6366f1;
+    background-color:#0f172a;
+    width:70%;
+    height:70px;
+    position:relative;
+    left:60px;
+}
+.para1{
+    font-size:40px;
+    position:relative;
+    bottom:30px;
+}
+.mail{
+    font-family:Verdana;
+    color:white;
+    position:relative;
+    bottom:115px;
+    left:60px;
+    font-size:15px;
+}
+.para2{
+    color:#94a3b8;
+    font-size:15px;
+    position:relative;
+    bottom:130px;
+    left:60px;
+}
+.div2{
+    border:2px solid #6366f1;
+    background-color:#0f172a;
+    width:70%;
+    height:70px;
+    position:relative;
+    left:60px;
+    top:20px;
+}
+.emoji1{
+    font-size:30px;
+    position:relative;
+    bottom:20px;
+}
+.head{
+    font-family:'Times New Roman';
+    color:white;
+    position:relative;
+    bottom:90px;
+    left:50px;
+}
+.chat{
+    color:#94a3b8;
+    font-size:15px;
+    position:relative;
+    bottom:100px;
+    left:50px;
+}
+.div3{
+    border:2px solid #6366f1;
+    background-color:#0f172a;
+    width:70%;
+    height:70px;
+    position:relative;
+    left:60px;
+    top:40px;
+}
+.emoji2{
+    font-size:35px;
+    position:relative;
+    bottom:30px;
+}
+.head1{
+    font-family:'Times New Roman';
+    color:white;
+    font-size: 20px;
+    position:relative;
+    bottom:110px;
+    left:45px;
+}
+.call{
+    color:#94a3b8;
+    font-size:15px;
+    position:relative;
+    bottom:125px;
+    left:50px;
+}
+.side2{
+border:2px solid #6366f133;
+     background-color:#1A2A3D;
+            position:relative;
+            bottom:150px;
+            width: 100%;
+            height:390px;
+            top:120px;
+}
+.h1{
+    font-family:"Montserrat";
+    color:white;
+    position:relative;
+    left:40px;
+}
+.div4{
+    border:2px solid #6366f1;
+    background-color:#0f172a;
+    width:70%;
+    height:70px;
+    position:relative;
+    left:60px;
+    bottom:-10px;
+}
+.head2{
+    font-family:'Times New Roman';
+    color:white;
+    font-size:20px;
+    position:relative;
+    bottom:10px;
+    left:10px;
+}
+.address{
+    font-family:18px;
+    color:#94a3b8;
+    position:relative;
+    bottom:25px;
+    left:10px;
+}
+.div5{
+     border:2px solid #6366f1;
+    background-color:#0f172a;
+    width:70%;
+    height:70px;
+    position:relative;
+    left:60px;
+    bottom:-20px;
+}
+.head3{
+    font-family:'Times New Roman';
+    color:white;
+    font-size:20px;
+    position:relative;
+    bottom:10px;
+    left:10px;
+}
+.address1{
+    color:#94a3b8;
+    position:relative;
+    bottom:28px;
+    left:10px;
+}
+.div6{
+     border:2px solid #6366f1;
+    background-color:#0f172a;
+    width:70%;
+    height:70px;
+    position:relative;
+    left:60px;
+    bottom:-30px;
+}
+.head4{
+    font-family:'Times New Roman';
+    color:white;
+    font-size:20px;
+    position:relative;
+    bottom:10px;
+    left:10px;
+}
+.address2{
+    color:#94a3b8;
+    position:relative;
+    bottom:28px;
+    left:10px;
+}
+.footer {
+    background: #0B162B;
+    padding: 60px 0;
+    color: #CAD3E8;
+    font-family: 'Sarabun', sans-serif;
+}
+.footer-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 60px;
+}
+.footer-left .logo {
+    color: #7C8CFF;
+    font-size: 28px;
+    margin: 0 0 10px 0;
+}
+.footer-left .desc {
+    color: #A9B5CC;
+    font-size: 16px;
+    margin-top: 5px;
+    margin-left:60px;
+}
+.footer-columns {
+    display: flex;
+    gap: 80px;
+}
+.footer-col h3 {
+    font-size: 18px;
+    margin-bottom: 12px;
+    color: #ffffff;
+}
+.footer-col a {
+    display: block;
+    text-decoration: none;
+    color: #A9B5CC;
+    margin-bottom: 8px;
+    font-size: 15px;
+    transition: 0.2s;
+}
+.footer-col a:hover {
+    color: #7C8CFF;
+}
+.footer-line {
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+    border: 0;
+    height: 1px;
+    background: #1A2338;
+}
+.footer-bottom {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #A9B5CC;
+    font-size: 14px;
+}
+.social-links a {
+    color: #A9B5CC;
+    margin-left: 20px;
+    text-decoration: none;
+    transition: 0.2s;
+}
+.social-links a:hover {
+    color: #7C8CFF;
+}
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <img class="logo" src="arise.png">
+            <div class="nav-links">
+                <a  href="#love">features</a>
+                <a  href="#nana">pricing</a>
+                <a  href="#why">About</a>
+                <a  href="#contact">Contact</a>
+                <a href="https://youtu.be/yJg-Y5byMMw"><button class="t">About Arise</button></a>
+            </div>
+        </nav>
+    </header>
+    <div class="content">
+        <section class="hero-section">
+            <img class="ko" src="https://i.pinimg.com/1200x/02/05/d6/0205d647bc5974157f7d3451cb489f49.jpg">
+            <h1 class="hi">
+                <span class="a">Arise</span>
+                <span class="em">Empowering the Next Digital Generation</span>
+            </h1>
+            <p class="hu">Secure, fast, and intelligent file management for modern teams. Collaborate seamlessly across your organization.</p>
+            <button class="bhai">Get Started Free</button>
+        </section>
+        
+        <div class="features-section">
+            <h2 id="love">Everything You Need to Store</h2>
+            <p class="hasu">Powerful features designed to streamline your workflow and boost productivity</p>
+            
+            <div class="features-container">
+                <div class="b">
+                    <div class="emoji">🔒</div>
+                    <h3 class="p">Enterprise-Grade Security</h3>
+                    <div class="k">Your data is protected with bank-level encryption, both in transit and at rest. We're compliant with SOC 2, GDPR, and HIPAA standards.</div>
+                    <div class="words">
+                        <h4>✅ 256-bit AES encryption</h4>
+                        <h4>✅ Two-factor authentication</h4>
+                        <h4>✅ Regular security audits</h4>
+                    </div>
+                </div>
+                
+                <div class="ka">
+                    <div class="icon">🤝</div>
+                    <h3 class="pi">Real-time Collaboration</h3>
+                    <div class="miku">Work together seamlessly with your team. See changes as they happen with live editing, comments, and instant notifications.</div>
+                    <div class="mcm">
+                        <h4>✅ Live document editing</h4>
+                        <h4>✅ Commenting and tagging</h4>
+                        <h4>✅ Activity tracking</h4>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="wa">
+                <img class="hmm" src="hi.png" width="250px" height="auto">
+                <img class="hukum" src="bye.png" width="250px" height="240px">
+                <img class="kunku" src="kuku.png" width="250px" height="240px">
+                <img class="hasini" src="kiki.png" width="250px" height="240px">
+            </div>
+            
+            <div id="nana">
+                <h2 class="niru">Team That Grows With You</h2>
+                <p class="oil">Flexible plans designed to fit your needs, whether you're a solo user or a large enterprise.</p>
+                <div class="lokha">
+                   <h3 class="team">Team Members</h3>
+                    <form>
+                        <input class="kichiri" type="range" value="0">
+                    </form>
+                    <h3 class="num">10</h3>
+                    <div class="roller">
+                        <h3 class="joke">Starter</h3>
+                        <h4 class="iconic">$<span class="apple">29/Month</span></h4>
+                        <p><span class="reddit">✔️</span><span class="green">Up to 10 team members</span></p>
+                        <p><span class="collecter">✔️</span><span class="yellow">100 GB Storage</span></p>
+                        <p><span class="magic">✔️ </span><span class="voilet">Basic Support</span></p>
+                        <p><span class="powder">✔️ </span><span class="product">Email Access</span></p>
+                        <a href="https://en.wikipedia.org/wiki/Singapore"><button class="gas">Get Started</button></a>
+                    </div>
+                    <div class="singer"></div>
+                    <h2 class="lala">Professional</h2>
+                    <p><span class="young">$</span><span class="power">99/Month</span></p>
+                    <p><span class="tel">✔️</span><span class="hin">Up to 50 team members</span></p>
+                    <p><span class="mat">✔️</span><span class="idea">1 TB storage</span></p>
+                    <p><span class="phy">✔️</span><span class="che">Advanced collaboration</span></p>
+                    <p><span class="pj">✔️</span><span class="jp">Priority support</span></p>
+                    <a href="https://www.spacex.com/"><button class="jet">Get Started</button></a>
+                    </div>
+                    <div class="meta">
+                        <h2 class="kiter">Enterprise</h2>
+                        <p><span class="bitter">$</span><span class="blue">150/Month</span></p>
+                        <p><span class="maa">✔️</span><span class="paa">Unlimited Team Members</span></p>
+                        <p><span class="va">✔️</span><span class="vi">Unlimited Storage</span></p>
+                        <p><span class="ur">✔️</span><span class="ke">Custom Integrations</span></p>
+                        <p><span class="ye">✔️</span><span class="dha">Dedicated Support</span></p>
+                        <a href="https://www.starbucks.com/"><button class="brand">Get Started</button></a>
+                    </div>
+                </div>
+    <div id="why">
+        <h1 class="kilo">Trusted by 10,000+ Teams Worldwide</h1>
+        <p class="count">Since 2025, we've been on a mission to revolutionize how teams collaborate and manage their digital assets.</p>
+        <div class="deva">
+            <p class="clock">99.9%</p>
+            <p class="rowdy">Uptime ABC</p>
+        </div>
+        <div class="sha">
+            <p class="tam">150+</p>
+            <p class="music">Countries Served</p>
+        </div>
+        <div class="toy">
+            <p class="king">10M+</p>
+            <p class="sak">Files Sync Weekly</p>
+    </div>
+    <div class="koda">
+        <p class="usiri">24/7</p>
+        <p class="refer">Customer Support</p>
+    </div>
+    <p class="company">ARISE was born from a simple frustration: existing cloud storage solutions were either too complex for small teams or too limited for growing businesses.<br>We built ARISE to be the perfect balance powerful enough for enterprises, simple enough for startups.<br>
+        <br><br>
+Our team of security experts, designers, and engineers work tirelessly to ensure your data is not just stored, but protected, organized, and always accessible when you need it most.</p>
+     </div>
+        </div>
+    </div>
+    <div id="contact">
+        <h2 class="contact1">Get In Touch</h2>
+        <p class="para-graph">Have questions? We'd love to hear from you. Send us a message and we'll respond as soon as possible.</p>
+        <div class="form">
+            <h3 class="send-us">Send us a Message</h3>
+            <p class="tc">Fill out the form below and our team will get back to you within 24<br>hours.</p>
+            <form>
+                <label class="label">Your Name</label><br>
+                <input class="banner" type="text" placeholder="Your name">
+                <label class="label2">Email Address</label><br>
+                <input class="banner2" type="text" placeholder="Abhi@example.com">
+                <label class="label3">Company Name</label><br>
+                <input class="banner3" type="text" placeholder="Company name(optional)">
+                <label class="label4">How can we Help?</label><br>
+                <select class="banner4">
+                    <option value>Select a topic</option>
+                    <option value="sales">sales excutive</option>
+                    <option value="software">software developer</option>
+                    <option value="IT">Full stack Developer</option>
+                    <option value="IT">Tester</option>
+                    <option value="sales">Marketing Manager</option>
+                </select>
+                <label class="label5">Message</label>
+                <textarea id="banner5"rows="9" placeholder="tell us more about your needs"></textarea>
+            </form>
+            <button class="submit">Submit</button>
+        </div>
+    </div>
+    <div class="side">
+        <h2 class="quick">Quick Contact</h2>
+        <div class="div1">
+            <p class="para1">📧</p>
+            <p><span class="mail">Email To Us</span></p>
+            <p class="para2">Arise@company.com</p>
+        </div>
+        <div class="div2">
+            <p class="emoji1">💬</p>
+            <h3 class="head">Chat With Us</h3>
+            <p><span class="chat">Available 9AM-6PM IST</span></p>
+        </div>
+        <div class="div3">
+            <p class="emoji2">📱</p>
+            <h3 class="head1">Call us</h3>
+            <p><span class="call">91+0987654321</span></p>
+        </div>
+        <div class="side2">
+            <h2 class="h1">Our Offices</h2>
+            <div class="div4">
+                <h2 class="head2">IN Mumbai</h2>
+                <p class="address">talik street<br>1986 pin</p>
+            </div>
+            <div class="div5">
+                <h3 class="head3">IN Tirupati</h3>
+                <p class="address1">Annamaya Circle<br>517501 Pin</p>
+            </div>
+            <div class="div6">
+                <h3 class="head4">IN Hydrabad</h3>
+                <p class="address2">Tech Road Circle<br>37949 Pin</p>
+            </div>
+        </div>
+        </div>
+    </div>
+    <hr>
+    <footer class="footer">
+    <div class="footer-container">
+        <div class="footer-left">
+            <h2 class="logo">ARISE</h2>
+            <p class="desc">Secure cloud storage for modern teams</p>
+        </div>
+        <div class="footer-columns">
+            <div class="footer-col">
+                <h3>Product</h3>
+                <a href="#">Features</a>
+                <a href="#">Pricing</a>
+                <a href="#">Security</a>
+            </div>
+            <div class="footer-col">
+                <h3>Company</h3>
+                <a href="#">About Us</a>
+                <a href="#">Careers</a>
+                <a href="#">Press</a>
+            </div>
+            <div class="footer-col">
+                <h3>Resources</h3>
+                <a href="#">Documentation</a>
+                <a href="#">API Reference</a>
+                <a href="#">Blog</a>
+            </div>
+        </div>
+    </div>
+    <hr class="footer-line">
+    <div class="footer-bottom">
+        <p>© 2025 ARISE. All rights reserved. | Designed by Abhinav</p>
+        <div class="social-links">
+            <a href="#">Twitter</a>
+            <a href="#">LinkedIn</a>
+            <a href="#">GitHub</a>
+        </div>
+    </div>
+</footer>
+</body>
+</html>
